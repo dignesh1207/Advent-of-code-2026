@@ -1,17 +1,3 @@
-# Key idea: just simulate it.
-
-# Keep one number, acc, starting at 2026. Go through the lines once, top to bottom:
-
-# Check the condition (if there is one). If it's false, skip the line.
-# Otherwise apply the line, either acc + X or X - acc.
-
-# Whatever acc holds at the end is the answer.
-
-# There's no searching, no recursion and no clever math. It's like following a recipe step by step. The only real work is reading each line correctly: which instruction it is, what number it uses, and whether it has an if.
-
-
-
-
 myfile = open("inputd11.txt", "r")
 lines = myfile.read().strip().split("\n")
 myfile.close()
